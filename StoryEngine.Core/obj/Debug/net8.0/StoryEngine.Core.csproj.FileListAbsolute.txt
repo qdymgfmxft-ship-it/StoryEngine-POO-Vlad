@@ -1,0 +1,11 @@
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\bin\Debug\net8.0\StoryEngine.Core.deps.json
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\bin\Debug\net8.0\StoryEngine.Core.dll
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\bin\Debug\net8.0\StoryEngine.Core.pdb
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\StoryEngine.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\StoryEngine.Core.AssemblyInfoInputs.cache
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\StoryEngine.Core.AssemblyInfo.cs
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\StoryEngine.Core.csproj.CoreCompileInputs.cache
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\StoryEngine.Core.dll
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\refint\StoryEngine.Core.dll
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\StoryEngine.Core.pdb
+D:\chestii de fuck\poo\Proiect_Mare_POO\StoryEngine.Core\obj\Debug\net8.0\ref\StoryEngine.Core.dll

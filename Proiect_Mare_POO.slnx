@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="StoryEditor.WinForms/StoryEditor.WinForms.csproj" />
+  <Project Path="StoryEngine.Core/StoryEngine.Core.csproj" />
+  <Project Path="StoryPlayer.WinForms/StoryPlayer.WinForms.csproj" />
+</Solution>
